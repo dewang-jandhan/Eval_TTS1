@@ -1,0 +1,22 @@
+# Core ML & Audio Processing
+torch
+numpy
+librosa
+soundfile
+
+# Hugging Face Ecosystem
+transformers
+datasets
+
+# Speaker Diarization / Embeddings
+pyannote.audio
+
+# Indic Text Processing
+indic-nlp-library
+indic-transliteration
+num_to_words
+
+# Evaluation Metrics (Optional but required for full suite)
+openai-whisper
+jiwer
+pesq
